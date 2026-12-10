@@ -82,7 +82,7 @@ GameObject:
   - component: {fileID: 5882583663996153641}
   - component: {fileID: 8930743177552746002}
   m_Layer: 0
-  m_Name: Enemy
+  m_Name: Chick_1
   m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -219,7 +219,7 @@ MonoBehaviour:
   maxHealth: 5
   moveSpeed: 3.5
   damage: 10
-  playerTransform: {fileID: 0}
+  playerTransform: {fileID: 8217431790737117459, guid: 060e01d7976f9dd449736903dc844b18, type: 3}
 --- !u!195 &8930743177552746002
 NavMeshAgent:
   m_ObjectHideFlags: 0
